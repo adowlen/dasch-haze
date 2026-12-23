@@ -4,3 +4,4 @@ __pycache__/
 stars_done.txt
 fields*.jsonl
 *_done.txt
+faint_background*

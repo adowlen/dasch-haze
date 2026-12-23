@@ -1,8 +1,8 @@
 """Resumable DASCH DR7 download, using curl as in DASCH's own API guide.
-usage: python3 dasch_download.py fields|stars|late|faintfields|faintstars  WORKERS  SECONDS"""
+usage: python3 dasch_download.py fields|stars|late|faintfields|faintstars|faintbg  WORKERS  SECONDS"""
 import sys,os,json,csv,time,subprocess,math,threading,gzip,io
 from concurrent.futures import ThreadPoolExecutor
-os.chdir(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(sys.argv[4] if len(sys.argv)>4 else os.path.dirname(os.path.abspath(__file__)))   # optional 4th argument: data folder
 B='https://api.starglass.cfa.harvard.edu/public/dasch/dr7/'
 FAINT=sys.argv[1].startswith('faint'); FF='fields_faint.jsonl' if FAINT else 'fields.jsonl'
 mode,W,SEC=sys.argv[1],int(sys.argv[2]),float(sys.argv[3]); T0=time.time(); lock=threading.Lock(); stop=threading.Event(); stat={}
@@ -35,24 +35,28 @@ def do_field(f):
     else: r.sort(key=lambda x:-int(x['num_matches']))
     append(FF,dict(field=i,ra=ra,dec=dec,rad=rad,stars=[{k:x[k] for k in('ref_number','gsc_bin_index','ra_deg','dec_deg','stdmag','color','num_matches','v_flag','mag_flag')} for x in r[:5]]))
 COL='date_jd series plate_number mosaic_number solution_number exposure_number x_image y_image mag_iso mag_aper magcal_iso magcal_local magcor_local extinction limiting_mag_local plate_center_dist_deg spatial_bin fwhm_pix ellipticity time_accuracy_days aflags bflags'.split()
+COLBG='date_jd plate_number mosaic_number background flux_iso flux_max_adu mag_auto kron_radius iso_area_sqdeg iso_area_0 iso_area_3 iso_area_5'.split()
 def do_star(s):
     if stop.is_set() or time.time()-T0>SEC-20: return
     c,b=call('lightcurve',dict(refcat='apass',ref_number=int(s['ref_number']),gsc_bin_index=int(s['gsc_bin_index'])))
     if c!=200: return
-    late=mode in('late','faintstars'); out=[]; mid=[]
+    late=mode in('late','faintstars','faintbg'); out=[]; mid=[]
     for x in csv.DictReader(json.loads(b)):
         try:
             if not x['mag_iso'] or float(x['mag_iso'])>90: continue
             t=float(x['date_jd'])
+            if mode=='faintbg':                                                  # plate background for the 1980s blue camera
+                if x['series']=='dnb': out.append([x[k] for k in COLBG])
+                continue
             if not late and 2413500<t<2424500: out.append([x[k] for k in COL])   # 1895-1925 detections
             if late and t>=2437600: out.append([x[k] for k in COL])              # 1962 onward
             if late and 2424500<=t<2437600: mid.append([x[k] for k in COL])      # 1925-1962
         except ValueError: pass
     with lock:
-        for f,q in ((('faint_1962_1990.jsonl.gz',out),) if FAINT else (('lightcurves_1962_1990.jsonl.gz',out),('lightcurves_1925_1962.jsonl.gz',mid)) if late else (('lightcurves_1895_1925.jsonl.gz',out),)):
+        for f,q in ((('faint_background_dnb.jsonl.gz' if mode=='faintbg' else 'faint_1962_1990.jsonl.gz',out),) if FAINT else (('lightcurves_1962_1990.jsonl.gz',out),('lightcurves_1925_1962.jsonl.gz',mid)) if late else (('lightcurves_1895_1925.jsonl.gz',out),)):
             with gzip.open(f,'at') as h: h.write(json.dumps(dict(ref=s['ref_number'],rows=q))+'\n')
         with open(DONE,'a') as h: h.write(s['ref_number']+'\n')
-DONE='faint_done.txt' if FAINT else 'late_done.txt' if mode=='late' else 'stars_done.txt'
+DONE='faintbg_done.txt' if mode=='faintbg' else 'faint_done.txt' if FAINT else 'late_done.txt' if mode=='late' else 'stars_done.txt'
 if mode in('fields','faintfields'): d=done(FF,'field'); jobs=[f for f in fields() if f[0] not in d]; fn=do_field
 else:
     d=set(open(DONE).read().split()) if os.path.exists(DONE) else set()
