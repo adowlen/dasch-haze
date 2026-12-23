@@ -4,7 +4,7 @@ Can century-old photographs of the night sky record volcanic haze in Earth's air
 
 Stars near the horizon shine through more air, so they look dimmer. Haze makes that dimming steeper. One wide photographic plate captures high and low stars together, so each plate can act as a haze reading. The DASCH project normally corrects this effect away. This project tries to measure it.
 
-**Status: closed as a negative result.** The method did not meet its own pass marks. The 1912 Katmai test was inconclusive, and a later check showed that the method was mostly reading plate background, not air. A correction fixed most of that, but not enough to pass, so the well-measured 1982 eruption was never opened. See `phase3.md`.
+**Status: closed as a negative result.** The method did not meet its own pass marks. The 1912 Katmai test was inconclusive, and a later check showed that about half of what the method read on the 1980s plates came from plate background, not air. Correcting for that made the readings steady but still too high to pass, so the well-measured 1982 eruption was never opened. See `phase3.md`.
 
 ## Result of the Katmai test
 

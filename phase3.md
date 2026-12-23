@@ -28,7 +28,7 @@ Full numbers are in `phase3_output.txt`. The script is `phase3_background.py`.
 
 ## What was learned
 
-- Without a background correction, plate-to-plate differences in dimming toward the horizon mostly reflect how dark the plate is around the stars, not haze. The likely source is sky glow, though this was not proven.
+- Without a background correction, about half of the dimming toward the horizon, and most of its change from year to year, came from how dark the plate is around the stars, not from haze. The likely source is sky glow, though this was not proven.
 - The Katmai analysis had no such correction. Its excess of 0.136 should not be read as evidence of volcanic haze.
 - After the correction the camera gives a steady reading, about twice what clean air should give. Something else still adds to it.
 
