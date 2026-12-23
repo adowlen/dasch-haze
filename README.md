@@ -4,7 +4,7 @@ Can century-old photographs of the night sky record volcanic haze in Earth's air
 
 Stars near the horizon shine through more air, so they look dimmer. Haze makes that dimming steeper. One wide photographic plate captures high and low stars together, so each plate can act as a haze reading. The DASCH project normally corrects this effect away. This project tries to measure it.
 
-**Status: not proven.** The first test, on the 1912 Katmai eruption, was inconclusive.
+**Status: not proven, and paused at a failed check.** The first test, on the 1912 Katmai eruption, was inconclusive. A second test on a well-measured eruption was stopped before its answer was opened, because the method does not yet read clean air. See `phase2.md`.
 
 ## Result of the Katmai test
 
@@ -39,9 +39,10 @@ An AI reviewer can share the blind spots of the AI that did the work. This is no
 
 ## Files
 
-- `dasch_download.py` downloads the star data from DASCH (about 25 minutes, 230 MB after trimming). Run `fields` first, then `stars`, repeating until none are left.
+- `dasch_download.py` downloads the star data from DASCH (about 25 minutes, 230 MB after trimming). Run `fields` first, then `stars`, repeating until none are left. For phase 2, run `faintfields`, then `faintstars`.
 - `haze_test.py` runs the test: `python3 haze_test.py DATA_DIR` (about 30 seconds; needs numpy, pandas, scipy).
 - `after_katmai.py` compares the two weightings and computes 1913 and 1914.
+- `phase2.md`, `chichon_test.py` and `phase2_checks.py` cover the 1982 El Chichon work.
 - `locked_plan.txt` holds the rules, written before 1912 was opened.
 - `adversarial_review.md` is the reviewer's report.
 

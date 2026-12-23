@@ -2,3 +2,5 @@ __pycache__/
 *.jsonl
 *.jsonl.gz
 stars_done.txt
+fields*.jsonl
+*_done.txt

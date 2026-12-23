@@ -1,0 +1,8 @@
+dnb mag_iso | reading by season {1976: 1.62, 1977: 1.85, 1978: 1.53, 1979: 1.75, 1980: 1.71, 1981: 1.95, 1986: 1.51, 1987: 1.48, 1988: 1.43} | quiet-year noise 0.199 | artificial haze recovered [1.   1.01]
+Oak Ridge dnb 1976-82 N 1.70+-0.03 (312 plates) | E 2.09+-0.18 (58 plates) | S 1.36+-0.03 (554 plates) | W 1.33+-0.10 (159 plates)
+Oak Ridge dnb 1986-89 N 1.44+-0.04 (251 plates) | E 1.45+-0.07 (88 plates) | S 1.05+-0.04 (304 plates) | W 1.20+-0.06 (154 plates)
+dnb mag_aper | reading by season {1976: 2.03, 1977: 2.26, 1978: 2.04, 1979: 2.12, 1980: 2.0, 1981: 2.21, 1986: 1.52, 1987: 1.5, 1988: 1.65} | quiet-year noise 0.245 | artificial haze recovered [1.13 0.9 ]
+Cambridge ac 1905-12 N 0.69+-0.03 (564 plates) | E 0.41+-0.05 (260 plates) | S 0.82+-0.02 (1608 plates) | W 0.50+-0.02 (1007 plates)
+Cambridge ac 1915-22 N 0.71+-0.03 (589 plates) | E 0.72+-0.04 (373 plates) | S 0.77+-0.02 (1989 plates) | W 0.52+-0.02 (1056 plates)
+Cambridge ai 1905-12 N 0.54+-0.02 (282 plates) | E 0.49+-0.05 (139 plates) | S 0.60+-0.02 (474 plates) | W 0.49+-0.03 (317 plates)
+Cambridge ai 1915-22 N 0.56+-0.02 (657 plates) | E 0.60+-0.03 (300 plates) | S 0.71+-0.01 (1136 plates) | W 0.51+-0.02 (832 plates)
