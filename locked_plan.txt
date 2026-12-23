@@ -1,0 +1,10 @@
+LOCKED PLAN - Katmai 1912 test (written before any 1912.4-1914.6 haze estimate was seen)
+Data: DASCH DR7, APASS catalogue, 2360 stars, cameras AC and AI in Cambridge MA. Light curve file sha256 begins ff41e226c164.
+Estimate: per-plate fit of raw isophotal magnitude on star brightness, colour, radial lens terms, camera gradients and airmass; plates combined with Student-t weights.
+Statistic: season k (mag/airmass, Jul-Jun) minus mean of up to 3 quiet seasons before and 3 after (1909, 1910, 1911 to 1912.4; 1915, 1916, 1917).
+Cameras combined with weights AC 0.329, AI 0.671. Noise = rms of the same statistic in 12 quiet years = 0.066; largest quiet year = 0.098.
+PRIMARY (Jul 1912-Jun 1913): PASS if combined >= 0.166 (2.5 noise units), larger than every quiet year, and both cameras positive.
+  FAIL if combined < -0.046 (rules out optical depth 0.1 at 2 noise units). Otherwise INCONCLUSIVE.
+SECONDARY (Jul-Dec 1912, peak haze): same rule, noise 0.056, largest quiet 0.090, PASS >= 0.140, FAIL < -0.025.
+Known before unhiding: injected haze is recovered at about 80% (AC about 65%, AI about 85%); the test has low power for optical depth 0.1.
+Any change after this point is exploratory and must be labelled so.

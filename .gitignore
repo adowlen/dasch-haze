@@ -1,0 +1,4 @@
+__pycache__/
+*.jsonl
+*.jsonl.gz
+stars_done.txt
