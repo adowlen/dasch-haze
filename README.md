@@ -1,4 +1,11 @@
-# Starlight as a haze meter
+# Two experiments on the Harvard plate archive (DASCH)
+
+1. **[Star clocks](star-clocks/README.md): found wrong dates in the archive.** Variable stars used as clocks show that 96 plates logged as January 1917 were taken in January 1918, and flag dozens of others as about one day off. Handwritten jackets back 11 of the 13 suspects checked.
+2. **Starlight as a haze meter: closed as a negative result.** Described below.
+
+---
+
+## Starlight as a haze meter
 
 Can century-old photographs of the night sky record volcanic haze in Earth's air?
 

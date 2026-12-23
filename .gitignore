@@ -5,3 +5,8 @@ stars_done.txt
 fields*.jsonl
 *_done.txt
 faint_background*
+*.npy
+*.pkl
+*.dat
+*.cat
+clocks*.json
