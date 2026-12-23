@@ -1,7 +1,8 @@
-# Two experiments on the Harvard plate archive (DASCH)
+# Experiments on the Harvard plate archive (DASCH)
 
 1. **[Star clocks](star-clocks/README.md): found wrong dates in the archive.** Variable stars used as clocks led to a block of 108 plates logged as January 1917 that were taken in January 1918, and flag dozens of others as about one day off. Handwritten jackets back all 13 of the block plates checked and 8 of 10 one-day suspects.
-2. **Starlight as a haze meter: closed as a negative result.** Described below.
+2. **[Plate-number check](number-check/README.md): found the same kind of errors across the archive.** Dates should rise with plate number. Across 389,799 plates, 313 have a likely wrong date and a proposed fix, including the 108 above.
+3. **Starlight as a haze meter: closed as a negative result.** Described below.
 
 ---
 
