@@ -6,10 +6,16 @@ A position check cannot do this. Until 1953 Harvard logged times by the stars (s
 
 ## Main results
 
-**1. A block of plates logged as January 1917 was taken in January 1918.** 96 plates, ac19632 to ac19748.
-- The stars prefer 1918 for 91 of the 96. The other five are too weak to decide.
-- The plate numbers fall between December 1917 and February 1918.
-- Three of three jackets checked are dated 1918 by hand.
+**1. A block of plates logged as January 1917 was taken in January 1918.** 108 plates, ac19632 to ac19751 (every dated plate in that range except ac19718 and ac19749, which the archive already has as 1918). An earlier version said 96: those are the ones with enough star data to score.
+- **Plate numbers.** They fall between December 1917 and February 1918. The genuine January 1917 plates are ac18385 to ac18498. With the block moved to 1918, ac19622 to ac19761 run in perfect time order.
+- **One camera in two places.** Taking the archive's dates as true, 38 of the 108 were exposed at the same time as a genuine January 1917 plate from the same camera (60 overlaps of 10 minutes or more). Genuine plates never overlap each other, and neither do block plates. `block_check.py` repeats this with no stars involved.
+- **Jackets.** 13 of 13 read are dated 1918 by hand: the first and last plates of the block, all five that the stars could not decide, and six others. Three were read blind in round 3; the other ten were read later, knowing what to look for. On ac19652 the year is clear but the written day is one earlier than the archive's night.
+- **Stars.** They prefer 1918 for 91 of the 96 they can score.
+- **Edges.** The jackets of ac19631 and ac19752, just outside the block, agree with the archive. So do those of ac19718 and ac19749 inside it.
+
+A quick pair to check: the archive has [ac18468](https://starglass.cfa.harvard.edu/plate/ac18468) and [ac19728](https://starglass.cfa.harvard.edu/plate/ac19728) taken 5 minutes apart on 23 January 1917 (UT), 30 degrees apart in the sky. Their jackets read Jan. 22, 1917 and Jan. 22, 1918.
+
+`block_1917.csv` lists all 108 with the evidence for each.
 
 **2. Dozens of other plates are dated about one day off.** 61 were frozen as suspects before new stars were downloaded.
 - New stars prefer the new date for 58 of the 60 that could be judged.
@@ -19,7 +25,7 @@ A position check cannot do this. Until 1953 Harvard logged times by the stars (s
 
 ![Result](star_clocks_result.png)
 
-`proposed_corrections.csv` lists every plate with its archive date, proposed date, evidence and doubts. These are proposals, not confirmed corrections. For one-day plates the score comes from the new stars only; for the 1917 block it combines all three teams.
+`proposed_corrections.csv` lists every plate scored with stars, with its archive date, proposed date, evidence and doubts. These are proposals, not confirmed corrections. For one-day plates the score comes from the new stars only; for the 1917 block it combines all three teams.
 
 ## How it got here, including what failed
 
@@ -45,7 +51,7 @@ A separate AI reviewer tried to disprove both claims. The 1917 claim survived. T
 - Few plates can be checked alone. About 5% of exposures are in groups where the method would catch a one-day error at least half the time.
 - The reviewer's rough extrapolation is about 1,000 one-day errors across the archive. Treat it as an order of magnitude.
 - A jacket can repeat a logbook's mistake, or be right where the database is wrong. The cause of each error has not been traced.
-- It is not known whether DASCH is already aware of these plates. DASCH has its own date checks. No published use of variable stars to audit an archive's dates to the day was found, but a search cannot prove there is none.
+- It is not known whether DASCH is already aware of these plates. Its known-issues page did not mention wrong dates when checked in December 2026, and DASCH has its own date checks. The 1917 block can be found from plate numbers alone, so the star clocks were how it was noticed here, not the only way to see it. No published use of variable stars to audit an archive's dates to the day was found, but a search cannot prove there is none.
 
 ## Running it
 
