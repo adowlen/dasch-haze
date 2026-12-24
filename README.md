@@ -70,3 +70,12 @@ The star data is not included because it is too large for GitHub. The light curv
 Data come from DASCH Data Release 7, Harvard College Observatory. See https://dasch.cfa.harvard.edu/citing/ for how to cite and acknowledge it. DASCH's citation page does not state a data licence.
 
 Analysis code and text were produced with Claude (Anthropic), directed by Alex Dowlen.
+
+## License
+
+Copyright 2026 Alex Dowlen.
+
+- **Code** (scripts and programs): [MIT](LICENSE). Use it for anything; keep the copyright notice.
+- **Our results and write-ups** (tables, figures, notes and reports we made): [Creative Commons Attribution 4.0](LICENSE-CC-BY-4.0.txt). Use them for anything; credit Alex Dowlen, link to this repository, and say if you changed them.
+
+**Not ours to license:** plate data, dates and pictures from DASCH (Harvard College Observatory), and data from other sources named in the write-ups. Those stay under their owners' terms. For DASCH, see its [citation page](https://dasch.cfa.harvard.edu/citing/).
