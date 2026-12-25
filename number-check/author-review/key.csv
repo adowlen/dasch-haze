@@ -1,0 +1,23 @@
+code,group,plate,archive_utc,proposed_utc,pattern
+1,block,ac19675,1917-01-14 08:49,1918-01-14 08:49,1917 block
+2,step,ai10934,1913-06-19 02:45,1912-06-19 02:45,year out of step with neighbours
+3,block,ac19703,1917-01-20 05:33,1918-01-20 05:33,1917 block
+4,block,ac19667,1917-01-13 23:59,1918-01-13 23:59,1917 block
+5,block,ac19682,1917-01-16 05:05,1918-01-16 05:05,1917 block
+6,climb,ir09367,1948-10-28 02:46,1946-10-28 02:46,year climbs by one per plate
+7,block,ac19699,1917-01-20 01:03,1918-01-20 01:03,1917 block
+8,camera a,a18247,1963-06-21 00:51,1936-02-03 00:51,Julian day off by a round number
+9,climb,i23989,1902-11-08 01:12,1899-11-08 01:12,year climbs by one per plate
+10,check,ac18436,1917-01-16T06:52:57.5Z,,"check plate, January 1917"
+11,step,i26449,1900-01-05 01:41,1901-01-05 01:41,year out of step with neighbours
+12,block,ac19726,1917-01-23 05:16,1918-01-23 05:16,1917 block
+13,step,mb01097,1909-09-23 00:00,1910-09-23 00:00,year out of step with neighbours
+14,step,i36195,1903-09-18 01:23,1909-09-18 01:23,year out of step with neighbours
+15,check,ac18485,1917-01-27T08:27:19.8Z,,"check plate, January 1917"
+16,check,ac18453,1917-01-18T04:18:29.7Z,,"check plate, January 1917"
+17,block,ac19680,1917-01-16 03:00,1918-01-16 03:00,1917 block
+18,climb,ir09369,1950-10-28 04:35,1946-10-28 04:35,year climbs by one per plate
+19,check,ac18444,1917-01-17T06:30:04.7Z,,"check plate, January 1917"
+20,block,ac19744,1917-01-30 05:04,1918-01-30 05:04,1917 block
+21,camera a,a17362,1935-05-21 18:38,1935-02-10 18:38,Julian day off by a round number
+22,climb,i23588,1910-09-21 03:35,1899-09-21 03:35,year climbs by one per plate

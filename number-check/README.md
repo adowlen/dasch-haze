@@ -22,7 +22,7 @@ Each Harvard camera numbered its plates in order, so dates should rise with plat
 - Four picked by hand: all four support the correction.
 - Eleven drawn at random from different groups: six support it, one is mixed, and four can't settle it (three not photographed, one with no year).
 - The mixed one is ac06265. Its written date says 1915, like the archive, but the Julian day on the same jacket and the plate number both say 1905. So some errors were made when the plate was filed, not later.
-- No camera "a" jackets were available to read. None of these readings were blind.
+- None of these readings were blind. The author later read 22 more jackets himself, camera "a" included, and all 22 agreed with the lists: see [author-review](author-review/result.md).
 
 ## Limits
 
