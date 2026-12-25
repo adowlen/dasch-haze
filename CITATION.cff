@@ -17,4 +17,6 @@ keywords:
 license:
   - CC-BY-4.0
   - MIT
+version: "1.0.0"
+date-released: "2026-12-25"
 repository-code: "https://github.com/adowlen/dasch-haze"
