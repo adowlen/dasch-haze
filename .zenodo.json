@@ -4,7 +4,8 @@
   "upload_type": "dataset",
   "creators": [
     {
-      "name": "Dowlen, Alex"
+      "name": "Dowlen, Alex",
+      "orcid": "0009-0007-3594-0288"
     }
   ],
   "license": "cc-by-4.0",
