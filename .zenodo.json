@@ -1,0 +1,33 @@
+{
+  "title": "Likely wrong dates in the DASCH archive of Harvard plates: lists, evidence and code",
+  "description": "<p>Evidence that 313 plates in the DASCH archive of Harvard photographic plates carry likely wrong dates, including 108 plates archived as January 1917 that were taken in January 1918. Holds the full lists with proposed corrections, a check of dates against plate numbers, a check that uses variable stars as clocks, an adversarial review and the code. Also holds an earlier test of plates as a record of volcanic haze. The corrections are proposals; DASCH has not confirmed them.</p><p>Most of the analysis code, the plate viewing and the text were produced by AI assistants (Claude, Anthropic; Muse Wonder, Meta) directed by Alex Dowlen, who is responsible for the content. Not peer reviewed. Code is released under the MIT license; results and write-ups under CC BY 4.0. DASCH's own data and plate images are not covered by these licenses.</p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Dowlen, Alex"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "DASCH",
+    "Harvard plates",
+    "photographic plates",
+    "astronomical archives",
+    "data quality",
+    "variable stars"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/adowlen/dasch-pilot",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "arXiv:2501.12977",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Most of the analysis code, the plate viewing and the text were produced by AI assistants (Claude, Anthropic; Muse Wonder, Meta) directed by Alex Dowlen, who is responsible for the content. Not peer reviewed. Code is released under the MIT license; results and write-ups under CC BY 4.0. DASCH's own data and plate images are not covered by these licenses."
+}

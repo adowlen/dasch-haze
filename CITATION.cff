@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "Likely wrong dates in the DASCH archive of Harvard plates: lists, evidence and code"
+authors:
+  - family-names: Dowlen
+    given-names: Alex
+abstract: "Evidence that 313 plates in the DASCH archive of Harvard photographic plates carry likely wrong dates, including 108 plates archived as January 1917 that were taken in January 1918. Holds the full lists with proposed corrections, a check of dates against plate numbers, a check that uses variable stars as clocks, an adversarial review and the code. Also holds an earlier test of plates as a record of volcanic haze. The corrections are proposals; DASCH has not confirmed them."
+keywords:
+  - "DASCH"
+  - "Harvard plates"
+  - "photographic plates"
+  - "astronomical archives"
+  - "data quality"
+  - "variable stars"
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/adowlen/dasch-haze"
